@@ -22,6 +22,7 @@ import {
 } from 'lucide-react';
 import type { ModuleId } from '../../types/math';
 import { cn, CREATOR_CREDIT, WHATSAPP_NUMBER, WHATSAPP_URL } from '../../utils/cn';
+import { InstallAppButton } from '../ui/InstallAppButton';
 
 export interface NavItem {
   id: ModuleId;
@@ -173,6 +174,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <span className="text-[11px] text-slate-400">Explorer XP</span>
             <span className="font-mono text-xs font-semibold text-cyan-300">{xp} XP</span>
           </div>
+          <InstallAppButton />
           <a
             href={WHATSAPP_URL}
             target="_blank"

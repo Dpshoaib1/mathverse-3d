@@ -1,0 +1,26 @@
+{
+  "name": "MATHVERSE 3D — Interactive Mathematics",
+  "short_name": "MathVerse 3D",
+  "description": "Explore Mathematics. Visualize Everything. Learn Without Limits. Interactive 2D/3D geometry, unfolding nets, trigonometry, graphing calculator, matrices, algebra, statistics, calculus & AI tutor. Powered by Shoaib Khalid.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#040814",
+  "theme_color": "#070d1f",
+  "categories": ["education", "utilities"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
